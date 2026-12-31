@@ -24,3 +24,4 @@ Admin access = verified email in the two-address allowlist, enforced in `firesto
 `assets/img/logo.svg` and the icons are a vector recreation of the supplied logo. Replace `assets/img/logo.svg`, `assets/img/logo.png` and `assets/icons/*.png` with the official files when available.
 
 Never commit service-account keys or private credentials.
+ yup
