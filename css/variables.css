@@ -1,0 +1,15 @@
+:root{
+  --bg-0:#0d0418; --bg-1:#12061f; --bg-2:#1a0b2e; --bg-3:#241040;
+  --card:#1e0d38; --card-2:#2a1450; --line:rgba(176,124,255,.18);
+  --text:#f4ecff; --muted:#b9a6d8; --faint:#8a74b0;
+  --purple:#9d4dff; --purple-2:#7c2cf0; --purple-3:#5b21d6; --neon:#c58bff;
+  --red:#e2514a; --ok:#35d49a; --warn:#ffb84d; --err:#ff5c7a;
+  --grad:linear-gradient(135deg,#a45bff 0%,#6a2be0 55%,#4a1ab0 100%);
+  --grad-soft:linear-gradient(160deg,#2c1458 0%,#1a0b2e 100%);
+  --glow:0 0 24px rgba(157,77,255,.45);
+  --r-sm:12px; --r-md:18px; --r-lg:26px; --r-pill:999px;
+  --shadow:0 12px 40px rgba(5,0,15,.55);
+  --font:'Inter','Segoe UI',system-ui,-apple-system,Roboto,sans-serif;
+  --nav-h:68px; --side-w:248px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
