@@ -1,15 +1,19 @@
 :root{
-  --bg-0:#0d0418; --bg-1:#12061f; --bg-2:#1a0b2e; --bg-3:#241040;
-  --card:#1e0d38; --card-2:#2a1450; --line:rgba(176,124,255,.18);
-  --text:#f4ecff; --muted:#b9a6d8; --faint:#8a74b0;
+  --bg-0:#000000; --bg-1:#050505; --bg-2:#0c0c0c; --bg-3:#121212;
+  --card:#181818; --card-2:#202020; --line:#303030; --line-soft:rgba(255,255,255,.06);
+  --text:#ffffff; --muted:#929292; --faint:#6b6b6b;
   --purple:#9d4dff; --purple-2:#7c2cf0; --purple-3:#5b21d6; --neon:#c58bff;
+  --purple-tint:rgba(157,77,255,.14); --purple-line:rgba(157,77,255,.45);
   --red:#e2514a; --ok:#35d49a; --warn:#ffb84d; --err:#ff5c7a;
-  --grad:linear-gradient(135deg,#a45bff 0%,#6a2be0 55%,#4a1ab0 100%);
-  --grad-soft:linear-gradient(160deg,#2c1458 0%,#1a0b2e 100%);
-  --glow:0 0 24px rgba(157,77,255,.45);
-  --r-sm:12px; --r-md:18px; --r-lg:26px; --r-pill:999px;
-  --shadow:0 12px 40px rgba(5,0,15,.55);
+  --grad:linear-gradient(135deg,#a45bff 0%,#7c2cf0 60%,#5b21d6 100%);
+  --grad-soft:linear-gradient(160deg,#1d1d1d 0%,#161616 100%);
+  --grad-card:linear-gradient(160deg,#202020 0%,#141414 100%);
+  --glow:0 0 0 1px rgba(157,77,255,.35),0 8px 28px rgba(124,44,240,.35);
+  --r-sm:12px; --r-md:16px; --r-lg:24px; --r-pill:999px;
+  --shadow:0 1px 0 rgba(255,255,255,.05) inset,0 18px 40px -12px rgba(0,0,0,.85),0 2px 6px rgba(0,0,0,.5);
+  --shadow-sm:0 1px 0 rgba(255,255,255,.04) inset,0 6px 16px -6px rgba(0,0,0,.7);
+  --ease:cubic-bezier(.22,.8,.3,1);
   --font:'Inter','Segoe UI',system-ui,-apple-system,Roboto,sans-serif;
-  --nav-h:68px; --side-w:248px;
+  --nav-h:64px; --side-w:256px;
   --safe-b:env(safe-area-inset-bottom,0px);
 }
